@@ -69,3 +69,85 @@ The laboratory covers:
        DC01  FS01  WEB01     DEV   RH   COMM    Wazuh Elastic
                                                      │
                                                 Security Onion# documentation
+
+Security Principles
+Defense in Depth
+
+Multiple independent security controls are deployed
+throughout the environment.
+
+Network Segmentation
+
+Enterprise systems are separated into dedicated network
+segments according to their function and security
+requirements.
+
+Least Privilege
+
+Access should be granted according to business and
+security requirements.
+
+Zero Trust
+
+No network segment is implicitly trusted solely because
+of its location.
+
+Tamper-Evident Logging
+
+Security telemetry is centralized in a dedicated security
+segment to reduce the ability of compromised endpoints
+to manipulate their own evidence.
+
+Project Structure
+ALS-CORP/
+│
+├── documentation/
+├── infrastructure/
+├── active-directory/
+├── blue-team/
+├── red-team/
+├── devsecops/
+├── cloud/
+└── diagrams/
+
+Methodology
+
+The project follows an iterative engineering approach.
+
+Each implementation should produce:
+
+Requirement
+Issue
+Implementation
+Testing
+Evidence
+Documentation
+Commit
+Review
+Learning Philosophy
+
+ALS-CORP is not intended to demonstrate theoretical
+knowledge alone.
+
+Every major concept should be reinforced through practical
+implementation, experimentation and documentation.
+
+Author
+
+Aisson Luciano Sobrinho
+
+Software Engineering Student
+Cybersecurity — Offensive Security / Blue Team / Security Engineering
+
+Status
+
+🚧 Active Development
+
+Current phase:
+
+Sprint 0 — Foundation
+
+Next phase:
+
+Sprint 1 — Infrastructure & Network Foundation
+
